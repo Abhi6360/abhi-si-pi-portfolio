@@ -20,7 +20,11 @@ const MUTED = "rgba(148, 163, 184, .76)";
 const GRID = "rgba(38, 52, 73, 0.5)";
 
 function plotBounds(w: number, h: number): Plot {
-  return { left: Math.max(56, w * 0.095), right: w - Math.max(16, w * 0.035), top: 19, bottom: h - 52 };
+  const left = Math.max(56, w * 0.095);
+  const right = Math.max(left, w - Math.max(16, w * 0.035));
+  const top = 19;
+  const bottom = Math.max(top, h - 52);
+  return { left, right, top, bottom };
 }
 
 function drawAxes(
