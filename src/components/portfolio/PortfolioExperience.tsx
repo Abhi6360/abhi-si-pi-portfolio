@@ -350,7 +350,7 @@ function IntroSequence({
           <span className="intro-overline">HELLO, I&apos;M</span>
           <div className="intro-wordmark" id="intro-name">
             <span className="intro-name-first"><span>ABHIJITH G</span></span>
-            <span className="intro-wordmark-red intro-name-second"><span>MOGAVEER.</span></span>
+            <span className="intro-wordmark-blue intro-name-second"><span>MOGAVEER.</span></span>
           </div>
           <div className="intro-rule" />
           <p className="intro-domain-line" id="intro-description">SIGNAL INTEGRITY <i>/</i> POWER INTEGRITY <i>/</i> THERMAL ANALYSIS</p>
@@ -494,7 +494,7 @@ function Hero() {
       <div className="hero-copy" data-motion-reveal="hero-copy">
         <div className="hero-kicker"><span className="status-dot" /> BENGALURU, INDIA <span className="kicker-divider">/</span> OPEN TO CONNECT</div>
         <p className="hero-intro">HELLO, I&apos;M</p>
-        <h1 id="hero-title"><span className="hero-name-white">ABHIJITH G</span><span className="hero-name-red">MOGAVEER<span className="hero-name-period">.</span></span></h1>
+        <h1 id="hero-title"><span className="hero-name-white">ABHIJITH G</span><span className="hero-name-blue">MOGAVEER<span className="hero-name-period">.</span></span></h1>
         <div className="hero-role"><span /> SIGNAL INTEGRITY / POWER INTEGRITY / THERMAL ANALYSIS</div>
         <p className="hero-description">I analyse high-speed electronic systems across SERDES signal behaviour, power delivery and thermal performance — turning complex electrical behaviour into clear engineering decisions.</p>
         <div className="hero-actions" data-motion-stagger>
@@ -520,9 +520,9 @@ function Hero() {
         <div className="portrait-frame">
           <PortfolioPortrait className="portrait-image" alt="Portrait of Abhijith G Mogaveer" sizes="(max-width: 900px) 90vw, 58vw" />
         </div>
-        <div className="hero-float-tag hero-float-tag--one"><span className="float-dot float-dot-red" /><span><b>SERDES</b><small>HIGH-SPEED CHANNELS</small></span></div>
-        <div className="hero-float-tag hero-float-tag--two"><span className="float-dot float-dot-cyan" /><span><b>S-PARAMETERS</b><small>FREQUENCY DOMAIN</small></span></div>
-        <div className="hero-float-tag hero-float-tag--three"><span className="float-dot float-dot-amber" /><span><b>POWER / THERMAL</b><small>RELIABILITY STUDIES</small></span></div>
+        <div className="hero-float-tag hero-float-tag--one"><span className="float-dot float-dot-cyan" /><span><b>SERDES</b><small>HIGH-SPEED CHANNELS</small></span></div>
+        <div className="hero-float-tag hero-float-tag--two"><span className="float-dot float-dot-accent" /><span><b>S-PARAMETERS</b><small>FREQUENCY DOMAIN</small></span></div>
+        <div className="hero-float-tag hero-float-tag--three"><span className="float-dot float-dot-muted" /><span><b>POWER / THERMAL</b><small>RELIABILITY STUDIES</small></span></div>
         <div className="portrait-caption"><span className="portrait-caption-line" /><span><strong>ABHIJITH G MOGAVEER</strong><small>SI / PI / THERMAL ENGINEERING</small></span></div>
       </div>
       <div className="hero-bottom-note"><span>01 — 05 / PROFESSIONAL PROFILE</span><span>HIGH-SPEED HARDWARE / SYSTEM-LEVEL THINKING</span><a href="#expertise">SCROLL TO EXPLORE <ArrowDownRight size={12} /></a></div>
