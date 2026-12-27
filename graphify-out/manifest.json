@@ -1,0 +1,213 @@
+{
+  "next-env.d.ts": {
+    "mtime": 1795260968.1759553,
+    "seen": 1797674230.1405966,
+    "ast_hash": "97eb70391f4e22de8e740858b0d292f7",
+    "semantic_hash": "97eb70391f4e22de8e740858b0d292f7"
+  },
+  "next.config.ts": {
+    "mtime": 1795260968.201709,
+    "seen": 1797674230.1413465,
+    "ast_hash": "b243d5bb9268fab0d6a571bd0fa33b3a",
+    "semantic_hash": "b243d5bb9268fab0d6a571bd0fa33b3a"
+  },
+  "package.json": {
+    "mtime": 1795260968.2149675,
+    "seen": 1797674230.1417603,
+    "ast_hash": "ef07ce808c47bfe8ad5cc9d55c38cb87",
+    "semantic_hash": "ef07ce808c47bfe8ad5cc9d55c38cb87"
+  },
+  "postcss.config.mjs": {
+    "mtime": 1795260968.2787116,
+    "seen": 1797674230.142139,
+    "ast_hash": "239f3ebf717465dc636818a1a619398d",
+    "semantic_hash": "239f3ebf717465dc636818a1a619398d"
+  },
+  "scripts/check-motion-system.mjs": {
+    "mtime": 1795260968.805881,
+    "seen": 1797674230.1424692,
+    "ast_hash": "dff5c008ed0254718d3ef7f595d265f1",
+    "semantic_hash": "dff5c008ed0254718d3ef7f595d265f1"
+  },
+  "scripts/check-portfolio-integrity.mjs": {
+    "mtime": 1795260968.8329456,
+    "seen": 1797674230.1427867,
+    "ast_hash": "846e553efdf89c3fb173d2732f51d320",
+    "semantic_hash": "846e553efdf89c3fb173d2732f51d320"
+  },
+  "scripts/check-portrait-consistency.mjs": {
+    "mtime": 1795260968.8518696,
+    "seen": 1797674230.1431317,
+    "ast_hash": "6ebc5f41a198613f21a34aec4576d290",
+    "semantic_hash": "6ebc5f41a198613f21a34aec4576d290"
+  },
+  "scripts/check-static-export.mjs": {
+    "mtime": 1795260968.8805485,
+    "seen": 1797674230.1436512,
+    "ast_hash": "37e886a3953339b6dedfc7e756cfb146",
+    "semantic_hash": "37e886a3953339b6dedfc7e756cfb146"
+  },
+  "scripts/check-v116-architecture.mjs": {
+    "mtime": 1795260968.9094799,
+    "seen": 1797674230.143986,
+    "ast_hash": "6624bc33ab36826120b9618b8613a5f0",
+    "semantic_hash": "6624bc33ab36826120b9618b8613a5f0"
+  },
+  "scripts/test-engineering-calculations.mjs": {
+    "mtime": 1795260968.933845,
+    "seen": 1797674230.1442528,
+    "ast_hash": "ee5301f630514851c3ead0515a17d92a",
+    "semantic_hash": "ee5301f630514851c3ead0515a17d92a"
+  },
+  "src/app/case-studies/[slug]/page.tsx": {
+    "mtime": 1795260969.1780503,
+    "seen": 1797674230.1445088,
+    "ast_hash": "4da1bd68b82893828a37b411cbc5523b",
+    "semantic_hash": "4da1bd68b82893828a37b411cbc5523b"
+  },
+  "src/app/error.tsx": {
+    "mtime": 1795260968.9758637,
+    "seen": 1797674230.1447942,
+    "ast_hash": "700f5346e561821fd038cb3524b7fc8a",
+    "semantic_hash": "700f5346e561821fd038cb3524b7fc8a"
+  },
+  "src/app/globals.css": {
+    "mtime": 1795260969.0093079,
+    "seen": 1797674230.145054,
+    "ast_hash": "43be886282174a672ef4206d1ebef4b6",
+    "semantic_hash": "43be886282174a672ef4206d1ebef4b6",
+    "ast_empty": true
+  },
+  "src/app/layout.tsx": {
+    "mtime": 1795260969.066027,
+    "seen": 1797674230.145059,
+    "ast_hash": "d5da3183fac4596107dbc9cfb6f2b0b2",
+    "semantic_hash": "d5da3183fac4596107dbc9cfb6f2b0b2"
+  },
+  "src/app/not-found.tsx": {
+    "mtime": 1795260969.07574,
+    "seen": 1797674230.1453133,
+    "ast_hash": "cd0f90079a47b4908cd5ad282c0f4cb1",
+    "semantic_hash": "cd0f90079a47b4908cd5ad282c0f4cb1"
+  },
+  "src/app/page.tsx": {
+    "mtime": 1795260969.0956366,
+    "seen": 1797674230.1455667,
+    "ast_hash": "f633bae9f9a7fba50641ac7d3792309b",
+    "semantic_hash": "f633bae9f9a7fba50641ac7d3792309b"
+  },
+  "src/app/robots.ts": {
+    "mtime": 1795260969.1159716,
+    "seen": 1797674230.1458166,
+    "ast_hash": "973633ffaa07fe25703c0b10eb83abcd",
+    "semantic_hash": "973633ffaa07fe25703c0b10eb83abcd"
+  },
+  "src/app/sitemap.ts": {
+    "mtime": 1795260969.135921,
+    "seen": 1797674230.1460917,
+    "ast_hash": "39ce9ea6eac7dc10958df9d042b89122",
+    "semantic_hash": "39ce9ea6eac7dc10958df9d042b89122"
+  },
+  "src/components/portfolio/MotionSystem.tsx": {
+    "mtime": 1795260969.2218387,
+    "seen": 1797674230.146354,
+    "ast_hash": "02fb3d8ee358381c919379d199b1480d",
+    "semantic_hash": "02fb3d8ee358381c919379d199b1480d"
+  },
+  "src/components/portfolio/PortfolioExperience.tsx": {
+    "mtime": 1795260969.2359893,
+    "seen": 1797674230.1466148,
+    "ast_hash": "eca2625c3f3c5fc77204f64156d9383f",
+    "semantic_hash": "eca2625c3f3c5fc77204f64156d9383f"
+  },
+  "src/components/portfolio/VisualizerCanvas.tsx": {
+    "mtime": 1795260969.2458923,
+    "seen": 1797674230.1468754,
+    "ast_hash": "1c7391d31f8c37f4a0c668e55dbd9987",
+    "semantic_hash": "1c7391d31f8c37f4a0c668e55dbd9987"
+  },
+  "src/components/portfolio/labs/EngineeringCalculatorLab.tsx": {
+    "mtime": 1795260969.296039,
+    "seen": 1797674230.1471279,
+    "ast_hash": "d3f6ad031beb80302fda06d103678324",
+    "semantic_hash": "d3f6ad031beb80302fda06d103678324"
+  },
+  "src/components/portfolio/sections/ApproachSection.tsx": {
+    "mtime": 1795260969.3359683,
+    "seen": 1797674230.1473894,
+    "ast_hash": "0fc1953255b0b23b718468523d4d4599",
+    "semantic_hash": "0fc1953255b0b23b718468523d4d4599"
+  },
+  "src/components/portfolio/sections/CredentialsSection.tsx": {
+    "mtime": 1795260969.3548524,
+    "seen": 1797674230.147648,
+    "ast_hash": "fdd08233d71c51f5451adae3cab67f53",
+    "semantic_hash": "fdd08233d71c51f5451adae3cab67f53"
+  },
+  "src/components/portfolio/sections/ExperienceSection.tsx": {
+    "mtime": 1795260969.3675478,
+    "seen": 1797674230.147905,
+    "ast_hash": "469ff4a41c0bb0465edc697d0c34f432",
+    "semantic_hash": "469ff4a41c0bb0465edc697d0c34f432"
+  },
+  "src/components/portfolio/sections/ExpertiseSection.tsx": {
+    "mtime": 1795260969.386052,
+    "seen": 1797674230.148169,
+    "ast_hash": "f2ebd3d5d730e322132cebdf9d7b477c",
+    "semantic_hash": "f2ebd3d5d730e322132cebdf9d7b477c"
+  },
+  "src/components/portfolio/sections/SectionHeading.tsx": {
+    "mtime": 1795260969.407517,
+    "seen": 1797674230.1484284,
+    "ast_hash": "f1ffc48876f6c7889613b7f02307f950",
+    "semantic_hash": "f1ffc48876f6c7889613b7f02307f950"
+  },
+  "src/components/portfolio/sections/SelectedWorkSection.tsx": {
+    "mtime": 1795260969.4248545,
+    "seen": 1797674230.1487029,
+    "ast_hash": "63dc696dbd9580f2fc2f33de2cf6d0f8",
+    "semantic_hash": "63dc696dbd9580f2fc2f33de2cf6d0f8"
+  },
+  "src/components/portfolio/sections/SignalLabSection.tsx": {
+    "mtime": 1795260969.4398682,
+    "seen": 1797674230.1489596,
+    "ast_hash": "eb3c494d6145cad744fb56996748bf12",
+    "semantic_hash": "eb3c494d6145cad744fb56996748bf12"
+  },
+  "src/data/case-studies.ts": {
+    "mtime": 1795260969.492588,
+    "seen": 1797674230.1492178,
+    "ast_hash": "0162b9da9a2c46b67012fe5332e03c52",
+    "semantic_hash": "0162b9da9a2c46b67012fe5332e03c52"
+  },
+  "src/data/profile.ts": {
+    "mtime": 1795260969.517758,
+    "seen": 1797674230.1494713,
+    "ast_hash": "6b012080d36405af281ab5cfe256c055",
+    "semantic_hash": "6b012080d36405af281ab5cfe256c055"
+  },
+  "src/lib/engineering-calculations.ts": {
+    "mtime": 1795260969.5456069,
+    "seen": 1797674230.1497266,
+    "ast_hash": "46ba39b51a1e4d94a6cfdb7cc06740f2",
+    "semantic_hash": "46ba39b51a1e4d94a6cfdb7cc06740f2"
+  },
+  "src/lib/motion-tokens.ts": {
+    "mtime": 1795260969.5660374,
+    "seen": 1797674230.1499693,
+    "ast_hash": "163b427d0a6a3c31c0d3c5b44d9296a7",
+    "semantic_hash": "163b427d0a6a3c31c0d3c5b44d9296a7"
+  },
+  "tsconfig.json": {
+    "mtime": 1795260968.328784,
+    "seen": 1797674230.1502185,
+    "ast_hash": "bc3c693ba92177c6c50ba869e39bb03b",
+    "semantic_hash": "bc3c693ba92177c6c50ba869e39bb03b"
+  },
+  "package-lock.json": {
+    "mtime": 1795283337.939886,
+    "seen": 1797674230.1504564,
+    "ast_hash": "f5784063c23cffde0c526fc9a63072c2",
+    "semantic_hash": "f5784063c23cffde0c526fc9a63072c2"
+  }
+}
